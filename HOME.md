@@ -14,7 +14,7 @@
 
 <br>
 
-[Mongoose](#02-Mongoose) | [NestJS] | [Kubenestes] | [AWS]
+[Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes] | [AWS]
 <br>
 
 ---
@@ -23,102 +23,18 @@
 
 ### 02 Mongoose
 
-<br>
-* [Schema 내 Validate 역할](https://github.com/kanghyungmin/kanghyungmin/wiki/HOME/_edit)
----
+<br>  
 
-<br>
-
-### 03 사용자 매뉴얼
-
-<br>
-
-- 모아영 서비스 사용법이 궁금하다면 아래의 문서를 참고할 수 있습니다.
-
-<br>
-
-> [<span style="color:gray">1️⃣ 개설자로 통화방 생성하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-1%EF%B8%8F%E2%83%A3)
->
-> [<span style="color:gray">2️⃣ 참여자로 통화방 입장하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-2%EF%B8%8F%E2%83%A3)
->
-> [<span style="color:gray">3️⃣ 대기방 활용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-3%EF%B8%8F%E2%83%A3)
->
-> [<span style="color:gray">4️⃣-1️⃣ 영상통화 이용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-4%EF%B8%8F%E2%83%A3-1%EF%B8%8F%E2%83%A3)
->
-> [<span style="color:gray">4️⃣-2️⃣ 영상통화 활용하기</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-4%EF%B8%8F%E2%83%A3-2%EF%B8%8F%E2%83%A3)
-
-<br>
+* [Schema 내 Validate 역할](www.google.co.kr)  
+* [withtransaction](www.google.co.kr)  
+* [Serialization](www.google.co.kr)  
 
 ---
 
 <br>
 
-### 04 개발자 매뉴얼
+### 03 NestJS
+* [Dto 내 BigNumber 적용하여 Data Type 일관성 향상](www.google.co.kr)  
 
 <br>
 
-- 모아영 프로젝트의 주요 기능에 도움을 주고 싶은 개발자는 아래의 문서를 참고할 수 있습니다.
-
-<br>
-
-> [📃 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%96%BC%EA%B5%B4-%EB%B2%97%EC%96%B4%EB%82%A8-%EA%B0%90%EC%A7%80)
->
-> [📃 <span style="color:gray">_단축키_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A8%EC%B6%95%ED%82%A4)
->
-> [📃 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%B0%B8%EC%97%AC%EC%9E%90-%EC%9D%8C%EC%84%B1-%EC%95%88%EB%82%B4)
->
-> [📃 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%B0%9C%ED%99%94%EC%9E%90-%EC%9E%85-%ED%99%95%EB%8C%80)
->
-> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%EC%83%9D%EC%84%B1)
->
-> [📃 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%9E%90%EB%A7%89-%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-
-<br>
-
----
-
-<br>
-
-### 05 모아영 프로젝트에 참여하기
-
-<br>
-
-[Contributing !](https://github.com/daaaayeah/oss-moayoung/blob/main/CONTRIBUTING.md)
-
-<br>
-
----
-
-<br>
-
-### 06 Contributor
-
-<br>
-
-|            |                                                        Github                                                         |        Contact        |
-| :--------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------: |
-| @daaaayeah | [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/daaaayeah) |   508yeah@gmail.com   |
-|  @byhhh2   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/byhhh2)   | rlaalsdl111@gmail.com |
-| @sally2596 | [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/sally2596) |  sally2596@gmail.com  |
-|  @kxxxda   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/kxxxda)   |   rpekgus@gmail.com   |
-
-<br>
-
----
-
-<br>
-
-### 07 라이선스
-
-<br>
-
-- 모아영에 사용된 오픈소스, 라이브러리 등의 라이선스를 확인할 수 있습니다.
-
-<br>
-
-| Moayoung | <a href="https://github.com/daaaayeah/oss-moayoung/blob/main/LICENSE">Apache-2.0</a> |
-| :------: | :----------------------------------------------------------------------------------: |
-
-<br>
-
-<a href="https://github.com/daaaayeah/oss-moayoung/wiki/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%7C-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0">자세히 보기</a>
