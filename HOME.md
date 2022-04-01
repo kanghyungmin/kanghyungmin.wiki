@@ -8,11 +8,13 @@
 
 <br>
 
-새ㅗㅂ게. 
+스타트업에서 종사한 지 어연 10개월이 지난간다. 스프린트가 1주일 단위로 돌아가는 업무 환경이라 업무 쳐내느라  
+익혔던 것을 기록할 시간이 없었다는 핑계로 어떠한 기록도 하지 않았다.  
+내가 생각했던 것을 남들한테 이야기하고 그리고, 나의 생각들을 정리하고자 늦었지만 이제서라도 기록을 해야 겠다. 
 
 <br>
 
-[홈페이지 바로가기](https://moayoung-call.web.app/) | [개발 로드맵](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e493c21e-65c5-4dd6-8e9c-6ffafe1e26b4/%EA%B0%9C%EB%B0%9C_%EA%B3%84%ED%9A%8D.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211110T121957Z&X-Amz-Expires=86400&X-Amz-Signature=74392b999228215201a0187234e0f60bc8293d3d0dd25dd59dc8ab9dd23fbc15&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EA%25B0%259C%25EB%25B0%259C%2520%25EA%25B3%2584%25ED%259A%258D.pdf%22) | [시스템 구성도](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/277c109d-7a2f-4c01-b488-30aff2a5400f/%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211110T122017Z&X-Amz-Expires=86400&X-Amz-Signature=7ee0a2c84c72f84f12ccdf9c59274d42e9874f7dfbcebf95c61e7dafa80e3175&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%25EA%25B5%25AC%25EC%2584%25B1%25EB%258F%2584.png%22)
+[Mongoose](#mongoose) | [개발 로드맵](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e493c21e-65c5-4dd6-8e9c-6ffafe1e26b4/%EA%B0%9C%EB%B0%9C_%EA%B3%84%ED%9A%8D.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211110T121957Z&X-Amz-Expires=86400&X-Amz-Signature=74392b999228215201a0187234e0f60bc8293d3d0dd25dd59dc8ab9dd23fbc15&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EA%25B0%259C%25EB%25B0%259C%2520%25EA%25B3%2584%25ED%259A%258D.pdf%22) | [시스템 구성도](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/277c109d-7a2f-4c01-b488-30aff2a5400f/%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211110T122017Z&X-Amz-Expires=86400&X-Amz-Signature=7ee0a2c84c72f84f12ccdf9c59274d42e9874f7dfbcebf95c61e7dafa80e3175&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%25EA%25B5%25AC%25EC%2584%25B1%25EB%258F%2584.png%22)
 
 <br>
 
@@ -20,7 +22,7 @@
 
 <br>
 
-### 02 기능
+### 02 Mongoose
 
 <br>
 
