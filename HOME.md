@@ -24,30 +24,7 @@
 ### 02 Mongoose
 
 <br>
-
-- 모아영의 사용자는 영상 통화를 하면서 시각적 편의 기능인 얼굴 벗어남 감지, 고 대비, 단축키 음성 안내와 청각적 편의 기능인 발화자 입 확대, 자동 자막, 참여자 음성 알림 등을 사용할 수 있습니다.
-- 장애인 사용자는 별도의 도움 없이 혼자서도 서비스를 편리하게 이용할 수 있고, 비장애인 사용자는 현존하는 서비스의 부족한 점을 보완하여 더욱 편리한 서비스를 이용할 수 있습니다. 모아영은 비대면 활동으로 인한 장애인과 비장애인의 격차를 해소합니다.
-
-<br>
-
-> [👥 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%96%BC%EA%B5%B4-%EB%B2%97%EC%96%B4%EB%82%A8-%EA%B0%90%EC%A7%80)
->
-> [📢 <span style="color:gray">_단축키_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%8B%A8%EC%B6%95%ED%82%A4)
->
-> [🔉 <span style="color:gray">_참여자 음성 안내_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%B0%B8%EC%97%AC%EC%9E%90-%EC%9D%8C%EC%84%B1-%EC%95%88%EB%82%B4)
->
-> [👄 <span style="color:gray">_발화자 입 확대_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%B0%9C%ED%99%94%EC%9E%90-%EC%9E%85-%ED%99%95%EB%8C%80)
->
-> [📃 <span style="color:gray">_자동 자막 생성_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%9E%90%EB%8F%99-%EC%9E%90%EB%A7%89-%EC%83%9D%EC%84%B1)
->
-> [📥 <span style="color:gray">_자막 파일 다운로드_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%9E%90%EB%A7%89-%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
->
-> [💬 <span style="color:gray">_채팅_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%B1%84%ED%8C%85)
->
-> [💻 <span style="color:gray">_화면 공유_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%ED%99%94%EB%A9%B4-%EA%B3%B5%EC%9C%A0)
-
-<br>
-
+* [Schema 내 Validate 역할](ㅇㅇㅇ)
 ---
 
 <br>
