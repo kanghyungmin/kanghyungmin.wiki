@@ -24,7 +24,7 @@
 ### 02 Mongoose
 
 <br>
-* [Schema 내 Validate 역할](ㅇㅇㅇ)
+* [Schema 내 Validate 역할](https://github.com/kanghyungmin/kanghyungmin/wiki/HOME/_edit)
 ---
 
 <br>
