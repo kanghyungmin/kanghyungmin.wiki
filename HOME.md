@@ -29,6 +29,8 @@
 
 <br>
 
+### 02 기능
+
 > [👥 <span style="color:gray">_얼굴 벗어남 감지_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%96%BC%EA%B5%B4-%EB%B2%97%EC%96%B4%EB%82%A8-%EA%B0%90%EC%A7%80)
 >
 > [📢 <span style="color:gray">_단축키_</span>](https://github.com/daaaayeah/oss-moayoung/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%8B%A8%EC%B6%95%ED%82%A4)
