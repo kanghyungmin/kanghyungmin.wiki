@@ -4,7 +4,7 @@
 
 <br>
 
-[Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes] | [AWS]
+[Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes] | [AWS] | [Trading Engine]
 
 <br>
 
@@ -29,3 +29,12 @@
 * [DI/IOC 개념 정리](https://github.com/kanghyungmin/kanghyungmin/wiki/NestJS-%7C-DI---IOC-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC)
 <br>
 
+### 04 Trading Engine
+
+<br>  
+
+* [Schema 내 Validate 역할](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Schema-%EB%82%B4-Validate-%EC%97%AD%ED%95%A0)  
+* [withtransaction](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-withtransactions)  
+* [Serialization](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Serialization)  
+
+---
