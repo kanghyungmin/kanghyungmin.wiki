@@ -14,9 +14,6 @@
 
 <br>  
 
-* [Limit Order](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Schema-%EB%82%B4-Validate-%EC%97%AD%ED%95%A0)  
-* [Stress Test(Trade)]
-* [Serialization](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Serialization)  
 
 ---
 
