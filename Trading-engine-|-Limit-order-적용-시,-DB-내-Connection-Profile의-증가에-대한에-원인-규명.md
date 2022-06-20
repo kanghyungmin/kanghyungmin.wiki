@@ -1,6 +1,7 @@
 ### 1. Overview 
 * FrontEnd에서 Order API를 클릭, Open Order 생성
-* Open Order의 해당 Ticker에 대한 (orderbook)data가 들어올 때 마다, Trade 함수 수행
+![image](https://user-images.githubusercontent.com/71746295/174521348-91b6ca96-0417-4ebf-8964-5059f68f2e45.png)
+* Open Order의 해당 Ticker에 대한 socket (orderbook)data가 들어올 때 마다, Trade 함수 수행
 * 해당 로직은 Critical Section으로 Atomic 처리
 * Atomic 처리 시, Database의 Flag 사용
 * Code
@@ -79,8 +80,3 @@ DB flag를 사용하는데 이를 Socket이 들어올 때마다 처리하기 때
 
 ### 4. 기타 
 * 인프라 설계 시, 참조 필요. 
-
-
-
-
-
