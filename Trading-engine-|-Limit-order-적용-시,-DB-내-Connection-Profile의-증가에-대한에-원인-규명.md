@@ -71,7 +71,8 @@ DB flag를 사용하는데 이를 Socket이 들어올 때마다 처리하기 때
 위 값이 넘어가면 DB와의 Connection 비용이 증가한다.(Pool size 내면 괜찮을 듯으로 판단).  
 
 ### 3. 해결 방안
-* default pool size 증가([link](https://www.mongodb.com/docs/atlas/reference/atlas-limits/)
+* default pool size 증가([link](https://www.mongodb.com/docs/atlas/reference/atlas-limits/))
+
 ![image](https://user-images.githubusercontent.com/71746295/174520727-62f63ecf-0aa0-4a33-ad24-6091a0600ea7.png)
 
 * In memory에서 처리 
