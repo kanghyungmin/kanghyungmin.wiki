@@ -4,7 +4,7 @@
 
 <br>
 
-[Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes](#04-Trading Engine) | [AWS] | [Trading Engine](#03-NestJS)
+[Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes] | [AWS] | [Trading Engine](#04-Trading-Engine)
 
 <br>
 
@@ -30,7 +30,7 @@
 
 ---
 
-### 04 Trading Engine
+### 04 Trading-Engine
 
 <br>  
 
