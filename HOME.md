@@ -34,8 +34,7 @@
 
 <br>  
 
-* [Schema 내 Validate 역할](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Schema-%EB%82%B4-Validate-%EC%97%AD%ED%95%A0)  
-* [withtransaction](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-withtransactions)  
-* [Serialization](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Serialization)  
+* [Limit Order](https://github.com/kanghyungmin/kanghyungmin/wiki/Mongoose-%7C-Schema-%EB%82%B4-Validate-%EC%97%AD%ED%95%A0)  
+* [Stress Test(Trade)]
 
 ---
