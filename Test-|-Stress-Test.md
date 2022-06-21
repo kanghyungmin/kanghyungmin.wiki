@@ -14,7 +14,7 @@
 * 클라우드 인프라에 대한 지원
 
 ### 사용 방법
-1. Yaml file 생성  
+1. Yaml file 생성(stress.yaml)
 2. 테스트 시나리오 구성
    - 동시 접속자 수 : 2명
    - Test Period : 50s
