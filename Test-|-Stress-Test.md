@@ -40,3 +40,6 @@ scenarios:
   - artillery report report.json
 
 4. 결과 파일을 HTML로 표시
+  - 응답성, API 별 테스트 카운트, 응답 결과 등을 확인 가능
+  - 
+![image](https://user-images.githubusercontent.com/71746295/174705116-ae54f014-2010-4f62-95f3-534b39a93697.png)
