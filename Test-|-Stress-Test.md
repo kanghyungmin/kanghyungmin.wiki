@@ -1,3 +1,11 @@
+<br>
+<br>
+<br>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/71746295/174705856-ff2cce04-4cd1-424f-939a-0e4368ee9a66.png" />
+</p>
+
 ### Stress Test Tool 선정 조건
 * node 기반 load Test 툴. 이에, Test 수행 전/후, 다양한 hook 조건 추가 가능
 * Script 기반으로 유연하며 Devops에 통합이 쉬움
