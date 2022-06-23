@@ -6,7 +6,7 @@
 
 [Mongoose](#02-Mongoose) | [NestJS](#03-NestJS) | [Kubenestes] | [AWS] | [Trading Engine](#04-Trading-Engine) | [Test](#05-Test)
 
-[Devops](#06-devops)
+[Devops](#06-devops) | ETC(#ETC)
 
 <br>
 
@@ -44,6 +44,14 @@
 ---
 
 ### 06 Devops
+
+<br>  
+
+* [Deploy 방법론](https://github.com/kanghyungmin/kanghyungmin/wiki/Test-%7C-Stress-Test)
+
+---
+
+### ETC
 
 <br>  
 
